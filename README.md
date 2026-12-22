@@ -1,1 +1,20 @@
-# pocket-nest-updates
+# 🏠 Pocket Nest 다운로드
+
+바탕화면 위에서 돌아가는 아기자기한 도트 방꾸미기 방치형 게임이에요.
+
+## 설치하기 (윈도우)
+
+1. **[최신 버전 받기](https://github.com/dlwotkd203-sys/pocket-nest-updates/releases/latest)** → `Pocket Nest Setup x.y.z.exe` 를 내려받아요.
+2. 받은 파일을 실행해요.
+   - "Windows의 PC 보호" 파란 창이 뜨면 **추가 정보 → 실행**을 눌러 주세요. (개인이 만든 게임이라 인증서가 없어서 뜨는 안내예요)
+3. 설치가 끝나면 바탕화면 오른쪽 아래에 작은 방이 나타나요.
+
+## 업데이트
+
+한 번 설치하면 **새 버전이 나올 때마다 게임이 알아서 업데이트**돼요.
+게임을 켤 때(그리고 몇 시간마다) 새 버전을 확인해 뒤에서 받아 두고,
+**"✨ 새 버전 준비 완료 → 재시작해서 업데이트"** 알림이 뜨면 누르기만 하면 돼요. 그냥 꺼도 다음에 켤 때 적용돼요.
+
+---
+
+이 저장소는 업데이트 파일만 올라오는 곳이에요. 설치파일은 [Releases](https://github.com/dlwotkd203-sys/pocket-nest-updates/releases)에 있어요.
